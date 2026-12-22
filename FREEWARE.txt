@@ -1,0 +1,13 @@
+DeployX Mobile · Freeware
+Copyright © 2026 Pablo Villavicencio
+
+You may download, install and use DeployX Mobile free of charge.
+DeployX Mobile is proprietary software. Its source code is private.
+This permission applies to the compiled application. It does not grant a
+license to the DeployX source code. All other rights are reserved.
+Third-party components remain subject to their respective licenses.
+
+This application uses spake2-android 2.2.1 under the GNU LGPL v3.
+You may modify that library and recombine it with the compiled application
+for your own use, including reverse engineering to debug those changes.
+See THIRD-PARTY-NOTICES.txt for the license texts, sources and instructions.
