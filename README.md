@@ -8,20 +8,21 @@ Install apps from your phone’s storage, monitor performance and find duplicate
 
 [Quick start](#quick-start) · [Wireless ADB](#wireless-adb) · [Installation and testing](#installation-and-testing) · [DeployX 2.0 for Windows](https://github.com/pavillavic/DeployX)
 
-[**12 screenshots with English captions**](GALLERY.md)
+[**Screenshots in English**](GALLERY.md)
 
-<a href="https://raw.githubusercontent.com/pavillavic/DeployX-Mobile/main/images/home.png"><img src="images/home.png" width="290" alt="A Galaxy S21+ showing battery, memory, storage and tools in dark mode"></a>
+<a href="https://raw.githubusercontent.com/pavillavic/DeployX-Mobile/main/images/0.3.4/home.png"><img src="images/0.3.4/home.png" width="290" alt="A Galaxy S21+ showing battery, memory, storage and tools in dark mode"></a>
 
 *Galaxy S21+ · Sample device data · Spanish interface*
 
 ## Screenshots
 
-| **App installation**<br><a href="https://raw.githubusercontent.com/pavillavic/DeployX-Mobile/main/images/install.png"><img src="images/install.png" width="240" alt="An empty queue with Android selected and local ADB available"></a> | **Performance monitor**<br><a href="https://raw.githubusercontent.com/pavillavic/DeployX-Mobile/main/images/monitor.png"><img src="images/monitor.png" width="240" alt="A one-minute chart with 4.6 GB of RAM in use"></a> |
-| :---: | :---: |
-| **Wireless ADB**<br><a href="https://raw.githubusercontent.com/pavillavic/DeployX-Mobile/main/images/devices.png"><img src="images/devices.png" width="240" alt="Wireless debugging options and a blank pairing form"></a> | **App stores**<br><a href="https://raw.githubusercontent.com/pavillavic/DeployX-Mobile/main/images/stores.png"><img src="images/stores.png" width="240" alt="External store shortcuts and a link back to the installer"></a> |
-| **Exact duplicates**<br><a href="https://raw.githubusercontent.com/pavillavic/DeployX-Mobile/main/images/duplicates.png"><img src="images/duplicates.png" width="240" alt="A read-only folder scan before a folder has been selected"></a> | **Light theme**<br><a href="https://raw.githubusercontent.com/pavillavic/DeployX-Mobile/main/images/light.png"><img src="images/light.png" width="240" alt="The home screen with a light background and green highlights"></a> |
+*DeployX Mobile 0.3.4 Alpha · English interface · Sample device data*
 
-[See how to capture a PNG](GALLERY.md#png-capture) · [**View all 12 screenshots**](GALLERY.md)
+| **Home**<br><a href="https://raw.githubusercontent.com/pavillavic/DeployX-Mobile/main/images/0.3.4/home.png"><img src="https://raw.githubusercontent.com/pavillavic/DeployX-Mobile/main/images/0.3.4/home.png" width="240" alt="DeployX home and shortcuts"></a> | **Install App**<br><a href="https://raw.githubusercontent.com/pavillavic/DeployX-Mobile/main/images/0.3.4/install.png"><img src="https://raw.githubusercontent.com/pavillavic/DeployX-Mobile/main/images/0.3.4/install.png" width="240" alt="App installer and installation methods"></a> |
+| :---: | :---: |
+| **Screen**<br><a href="https://raw.githubusercontent.com/pavillavic/DeployX-Mobile/main/images/0.3.4/screen.png"><img src="https://raw.githubusercontent.com/pavillavic/DeployX-Mobile/main/images/0.3.4/screen.png" width="240" alt="Screen connection options"></a> | **Monitor**<br><a href="https://raw.githubusercontent.com/pavillavic/DeployX-Mobile/main/images/0.3.4/monitor.png"><img src="https://raw.githubusercontent.com/pavillavic/DeployX-Mobile/main/images/0.3.4/monitor.png" width="240" alt="Performance monitor"></a> |
+
+[Full gallery](GALLERY.md)
 
 ## Quick start
 
