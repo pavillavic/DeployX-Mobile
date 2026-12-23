@@ -1,10 +1,10 @@
 # DeployX Mobile
 
-**Android 11+ · Freeware · Closed source · Alpha 0.3.1**
+**Android 11+ · Freeware · Closed source · Alpha 0.3.4**
 
 Install apps from your phone’s storage, monitor performance and find duplicate files directly on Android. You can use DeployX Mobile without a PC or Termux.
 
-[**Download Alpha 0.3.1 for Android**](https://github.com/pavillavic/DeployX-Mobile/releases/download/v0.3.1-dev/DeployX-Mobile-0.3.1-dev.apk) · [Release notes](https://github.com/pavillavic/DeployX-Mobile/releases/tag/v0.3.1-dev) · [SHA-256](https://github.com/pavillavic/DeployX-Mobile/releases/download/v0.3.1-dev/SHA256SUMS.txt)
+[**Download Alpha 0.3.4 for Android**](https://github.com/pavillavic/DeployX-Mobile/releases/download/v0.3.4-dev/DeployX-Mobile-0.3.4-dev.apk) · [Release notes](https://github.com/pavillavic/DeployX-Mobile/releases/tag/v0.3.4-dev) · [SHA-256](https://github.com/pavillavic/DeployX-Mobile/releases/download/v0.3.4-dev/SHA256SUMS.txt)
 
 [Quick start](#quick-start) · [Wireless ADB](#wireless-adb) · [Installation and testing](#installation-and-testing) · [DeployX 2.0 for Windows](https://github.com/pavillavic/DeployX)
 
@@ -25,7 +25,7 @@ Install apps from your phone’s storage, monitor performance and find duplicate
 
 ## Quick start
 
-1. Download **DeployX-Mobile-0.3.1-dev.apk** and open it on a phone running Android 11 or later. Review the installation prompt. This alpha uses a development signing key.
+1. Download **DeployX-Mobile-0.3.4-dev.apk** and open it on a phone running Android 11 or later. Review the installation prompt. This alpha uses a development signing key.
 2. Open **Instalar App** (Install App) and tap **Elegir archivo** (Choose file). Press and hold the first file to select up to 20 items.
 3. Choose **Android** for the system installer. Review the package and confirm each installation. Android may ask you to allow installs from DeployX. Use **ADB local** after pairing if you prefer to install through wireless debugging.
 
@@ -52,6 +52,6 @@ Testing included a Samsung Galaxy S21+ running Android 15. Wireless ADB is exper
 
 DeployX uses Android’s file picker. The pairing code is temporary. Store links open in your browser. Review screenshots and exported reports before sharing them. Keep pairing codes, device identifiers and private logs out of public issues.
 
-© 2026 Pablo Villavicencio · [Freeware terms](FREEWARE.txt) · [Third-party notices](https://github.com/pavillavic/DeployX-Mobile/releases/download/v0.3.1-dev/THIRD-PARTY-NOTICES.txt)
+© 2026 Pablo Villavicencio · [Freeware terms](FREEWARE.txt) · [Third-party notices](https://github.com/pavillavic/DeployX-Mobile/releases/download/v0.3.4-dev/THIRD-PARTY-NOTICES.txt)
 
 DeployX Mobile is free to use. Its source code is private. GitHub’s automatic archives contain documentation and screenshots. Download the APK from **Assets** to install the app.
