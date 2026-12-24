@@ -1,10 +1,10 @@
-DeployX Mobile · Freeware
+KopeLab · Freeware
 Copyright © 2026 Pablo Villavicencio
 
-You may download, install and use DeployX Mobile free of charge.
-DeployX Mobile is proprietary software. Its source code is private.
+You may download, install and use KopeLab free of charge.
+KopeLab is proprietary software. Its source code is private.
 This permission applies to the compiled application. It does not grant a
-license to the DeployX source code. All other rights are reserved.
+license to the KopeLab source code. All other rights are reserved.
 Third-party components remain subject to their respective licenses.
 
 This application uses spake2-android 2.2.1 under the GNU LGPL v3.

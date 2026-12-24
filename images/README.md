@@ -1,5 +1,5 @@
-# DeployX Mobile screenshots
+# KopeLab screenshots
 
-[Open the gallery with English captions](../GALLERY.md) · [Back to DeployX Mobile](../README.md)
+[Open the English gallery](../GALLERY.md) · [Back to KopeLab](../README.md)
 
-These 12 screenshots show the Spanish interface of DeployX Mobile 0.3.1 Alpha using sample Galaxy S21+ data. Open any PNG to view it at full size.
+The [0.4.0 folder](0.4.0/) contains all 20 screenshots of KopeLab Alpha in English with sample device data. Open any PNG to view it at full size. The 0.3.4 folder preserves links from the earlier DeployX Mobile release.
